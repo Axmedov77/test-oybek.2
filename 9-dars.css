@@ -1,0 +1,125 @@
+.h7 {
+    background-color: yellow;
+}
+
+.h8 {
+    text-align: center;
+    border: 2px solid red;
+    background-color: aqua;
+    border-radius: 20px;
+    font-size: 40px;
+}
+
+i {
+    color: red;
+}
+
+.h9 {
+    color: green;
+    font-size: 30px;
+}
+
+.h10 {
+    color: green;
+    border: 2px solid yellow;
+    background-color: yellow;
+    text-align: center;
+    font-size: 25px;
+}
+
+h2 {
+
+
+
+    color: green;
+    font-size: 10px;
+
+}
+
+iframe {
+    text-align: center;
+    border-radius: 30px;
+}
+
+.h50 {
+    width: 90%;
+    border: 1px solid black;
+    height: 50px;
+
+}
+
+label {
+    font-size: 30px;
+    color: green;
+}
+
+.h12 {
+    font-size: 30px;
+}
+
+.h20 {
+    font-size: 25px;
+}
+
+.h50 {
+    border: 2px solid black;
+}
+
+button {
+    font-size: 50px;
+    width: 22%;
+    color: white;
+    background-color: blue;
+}
+
+th {
+    border: 1px solid black;
+    text-align: center;
+    font-size: 39px;
+}
+
+td {
+    border: 1px solid white;
+    text-align: center;
+    font-size: 25px;
+}
+
+html {
+    background-color: gainsboro;
+}
+
+table {
+    color: white;
+    width: 80%;
+    border-collapse: collapse;
+}
+
+.h21 {
+    background-color: red;
+    height: 50px;
+}
+
+.h30 {
+    background-color: green;
+    height: 40px;
+}
+
+.h31 {
+    background-color: blue;
+}
+
+.h90 {
+    background-color: black;
+}
+
+.h91 {
+    color: green;
+    background-color: yellow;
+    text-align: center;
+    font-size: 40px;
+    height: 40px;
+}
+
+input {
+    font-size: 30px;
+}
